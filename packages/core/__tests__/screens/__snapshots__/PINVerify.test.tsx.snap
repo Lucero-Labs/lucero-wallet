@@ -12,7 +12,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -29,7 +29,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "flex": 1,
             "justifyContent": "space-between",
             "padding": 20,
@@ -121,8 +121,8 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -156,7 +156,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -184,7 +184,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -212,7 +212,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -240,7 +240,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -268,7 +268,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -296,7 +296,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -324,7 +324,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -352,7 +352,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -380,7 +380,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -408,7 +408,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -436,7 +436,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -607,7 +607,7 @@ exports[`PINVerify Screen Keyboard submits PIN on enter 1`] = `
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "backgroundColor": "rgba(53, 130, 63, 0.35)",
+                "backgroundColor": "rgba(9, 99, 101, 0.35)",
                 "borderRadius": 4,
                 "opacity": 1,
                 "padding": 16,
@@ -675,7 +675,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -692,7 +692,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "flex": 1,
             "justifyContent": "space-between",
             "padding": 20,
@@ -750,8 +750,8 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -785,7 +785,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -813,7 +813,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -841,7 +841,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -869,7 +869,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -897,7 +897,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -925,7 +925,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -953,7 +953,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -981,7 +981,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1009,7 +1009,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1037,7 +1037,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1065,7 +1065,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1236,7 +1236,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "backgroundColor": "rgba(53, 130, 63, 0.35)",
+                "backgroundColor": "rgba(9, 99, 101, 0.35)",
                 "borderRadius": 4,
                 "opacity": 1,
                 "padding": 16,
@@ -1330,7 +1330,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "borderColor": "#42803E",
+                "borderColor": "#096365",
                 "borderRadius": 4,
                 "borderWidth": 2,
                 "opacity": 1,
@@ -1359,7 +1359,7 @@ exports[`PINVerify Screen PIN Verify renders correctly 1`] = `
                     },
                     Array [
                       Object {
-                        "color": "#42803E",
+                        "color": "#096365",
                         "fontSize": 18,
                         "fontWeight": "bold",
                         "textAlign": "center",
@@ -1394,7 +1394,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -1411,7 +1411,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "flex": 1,
             "justifyContent": "space-between",
             "padding": 20,
@@ -1503,8 +1503,8 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -1538,7 +1538,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1566,7 +1566,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1594,7 +1594,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1622,7 +1622,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1650,7 +1650,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1678,7 +1678,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1706,7 +1706,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1734,7 +1734,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1762,7 +1762,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1790,7 +1790,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1818,7 +1818,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1989,7 +1989,7 @@ exports[`PINVerify Screen PIN Verify renders correctly for biometrics change 1`]
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "backgroundColor": "rgba(53, 130, 63, 0.35)",
+                "backgroundColor": "rgba(9, 99, 101, 0.35)",
                 "borderRadius": 4,
                 "opacity": 1,
                 "padding": 16,

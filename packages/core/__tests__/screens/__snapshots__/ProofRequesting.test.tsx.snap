@@ -95,7 +95,7 @@ exports[`ProofRequesting Component generate new qr works correctly 1`] = `
                 "fontWeight": "normal",
               },
               Object {
-                "color": "#000000",
+                "color": "#00212D",
                 "marginTop": 8,
                 "textAlign": "center",
               },
@@ -166,7 +166,7 @@ exports[`ProofRequesting Component generate new qr works correctly 1`] = `
       onStartShouldSetResponder={[Function]}
       style={
         Object {
-          "backgroundColor": "rgba(53, 130, 63, 0.35)",
+          "backgroundColor": "rgba(9, 99, 101, 0.35)",
           "borderRadius": 4,
           "opacity": 1,
           "padding": 16,
@@ -314,7 +314,7 @@ exports[`ProofRequesting Component renders correctly 1`] = `
                 "fontWeight": "normal",
               },
               Object {
-                "color": "#000000",
+                "color": "#00212D",
                 "marginTop": 8,
                 "textAlign": "center",
               },
@@ -385,7 +385,7 @@ exports[`ProofRequesting Component renders correctly 1`] = `
       onStartShouldSetResponder={[Function]}
       style={
         Object {
-          "backgroundColor": "rgba(53, 130, 63, 0.35)",
+          "backgroundColor": "rgba(9, 99, 101, 0.35)",
           "borderRadius": 4,
           "opacity": 1,
           "padding": 16,
@@ -488,7 +488,7 @@ exports[`ProofRequesting Component renders correctly 2`] = `
                 "fontWeight": "normal",
               },
               Object {
-                "color": "#000000",
+                "color": "#00212D",
                 "marginTop": 8,
                 "textAlign": "center",
               },
@@ -559,7 +559,7 @@ exports[`ProofRequesting Component renders correctly 2`] = `
       onStartShouldSetResponder={[Function]}
       style={
         Object {
-          "backgroundColor": "#42803E",
+          "backgroundColor": "#096365",
           "borderRadius": 4,
           "opacity": 1,
           "padding": 16,

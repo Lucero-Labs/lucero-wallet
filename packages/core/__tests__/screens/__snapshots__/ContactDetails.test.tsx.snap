@@ -20,7 +20,7 @@ exports[`ContactDetails Screen Renders correctly 1`] = `
     style={
       Array [
         Object {
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "padding": 20,
         },
         false,
@@ -57,7 +57,7 @@ exports[`ContactDetails Screen Renders correctly 1`] = `
               },
               Object {
                 "alignSelf": "center",
-                "color": "#42803E",
+                "color": "#096365",
                 "fontSize": 90,
                 "lineHeight": 90,
               },
@@ -139,7 +139,7 @@ exports[`ContactDetails Screen Renders correctly 1`] = `
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "flexDirection": "row",
           "gap": 8,
           "marginTop": 10,
@@ -203,7 +203,7 @@ exports[`ContactDetails Screen Renders correctly 1`] = `
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "flexDirection": "row",
           "gap": 8,
           "marginTop": 10,
@@ -214,7 +214,7 @@ exports[`ContactDetails Screen Renders correctly 1`] = `
       testID="com.ariesbifold:id/RemoveFromWallet"
     >
       <
-        color="#D8292F"
+        color="#DF5141"
         height={20}
         width={20}
       />
@@ -228,7 +228,7 @@ exports[`ContactDetails Screen Renders correctly 1`] = `
               "fontWeight": "normal",
             },
             Object {
-              "color": "#D8292F",
+              "color": "#DF5141",
             },
           ]
         }
@@ -260,7 +260,7 @@ exports[`ContactDetails Screen Renders correctly with alt contact name 1`] = `
     style={
       Array [
         Object {
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "padding": 20,
         },
         false,
@@ -297,7 +297,7 @@ exports[`ContactDetails Screen Renders correctly with alt contact name 1`] = `
               },
               Object {
                 "alignSelf": "center",
-                "color": "#42803E",
+                "color": "#096365",
                 "fontSize": 90,
                 "lineHeight": 90,
               },
@@ -379,7 +379,7 @@ exports[`ContactDetails Screen Renders correctly with alt contact name 1`] = `
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "flexDirection": "row",
           "gap": 8,
           "marginTop": 10,
@@ -443,7 +443,7 @@ exports[`ContactDetails Screen Renders correctly with alt contact name 1`] = `
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "flexDirection": "row",
           "gap": 8,
           "marginTop": 10,
@@ -454,7 +454,7 @@ exports[`ContactDetails Screen Renders correctly with alt contact name 1`] = `
       testID="com.ariesbifold:id/RemoveFromWallet"
     >
       <
-        color="#D8292F"
+        color="#DF5141"
         height={20}
         width={20}
       />
@@ -468,7 +468,7 @@ exports[`ContactDetails Screen Renders correctly with alt contact name 1`] = `
               "fontWeight": "normal",
             },
             Object {
-              "color": "#D8292F",
+              "color": "#DF5141",
             },
           ]
         }

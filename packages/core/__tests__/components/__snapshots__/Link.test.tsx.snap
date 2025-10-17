@@ -29,7 +29,7 @@ exports[`Link Component Renders correctly, testID exists, and is pressable 1`] =
       Array [
         Object {
           "alignSelf": "flex-start",
-          "color": "#42803E",
+          "color": "#0086AA",
           "textDecorationLine": "underline",
         },
         Object {},

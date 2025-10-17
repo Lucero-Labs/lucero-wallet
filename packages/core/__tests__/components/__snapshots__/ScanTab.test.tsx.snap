@@ -47,7 +47,7 @@ exports[`ScanTab Component Renders correctly 1`] = `
     style={
       Array [
         Object {
-          "color": "#42803E",
+          "color": "#7CC3C4",
           "fontSize": 30,
         },
         undefined,

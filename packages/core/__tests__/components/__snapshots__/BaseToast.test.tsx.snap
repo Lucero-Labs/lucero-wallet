@@ -47,8 +47,8 @@ exports[`BaseToast Component Error renders correctly 1`] = `
           "marginTop": 25,
         },
         Object {
-          "backgroundColor": "#313132",
-          "borderColor": "#D8292F",
+          "backgroundColor": "#151919",
+          "borderColor": "#DF5141",
           "width": 675,
         },
       ]
@@ -68,7 +68,7 @@ exports[`BaseToast Component Error renders correctly 1`] = `
         style={
           Array [
             Object {
-              "color": "#D8292F",
+              "color": "#DF5141",
               "fontSize": 24,
             },
             Object {
@@ -184,7 +184,7 @@ exports[`BaseToast Component Error renders correctly 1`] = `
           style={
             Array [
               Object {
-                "color": "#D8292F",
+                "color": "#DF5141",
                 "fontSize": 24,
               },
               Object {
@@ -255,8 +255,8 @@ exports[`BaseToast Component Info renders correctly 1`] = `
           "marginTop": 25,
         },
         Object {
-          "backgroundColor": "#313132",
-          "borderColor": "#0099FF",
+          "backgroundColor": "#00212D",
+          "borderColor": "#0086AA",
           "width": 675,
         },
       ]
@@ -276,7 +276,7 @@ exports[`BaseToast Component Info renders correctly 1`] = `
         style={
           Array [
             Object {
-              "color": "#0099FF",
+              "color": "#0086AA",
               "fontSize": 24,
             },
             Object {
@@ -392,7 +392,7 @@ exports[`BaseToast Component Info renders correctly 1`] = `
           style={
             Array [
               Object {
-                "color": "#0099FF",
+                "color": "#0086AA",
                 "fontSize": 24,
               },
               Object {
@@ -463,8 +463,8 @@ exports[`BaseToast Component Success renders correctly 1`] = `
           "marginTop": 25,
         },
         Object {
-          "backgroundColor": "#313132",
-          "borderColor": "#2E8540",
+          "backgroundColor": "#096365",
+          "borderColor": "#7CC3C4",
           "width": 675,
         },
       ]
@@ -484,7 +484,7 @@ exports[`BaseToast Component Success renders correctly 1`] = `
         style={
           Array [
             Object {
-              "color": "#2E8540",
+              "color": "#7CC3C4",
               "fontSize": 24,
             },
             Object {
@@ -600,7 +600,7 @@ exports[`BaseToast Component Success renders correctly 1`] = `
           style={
             Array [
               Object {
-                "color": "#2E8540",
+                "color": "#7CC3C4",
                 "fontSize": 24,
               },
               Object {
@@ -671,8 +671,8 @@ exports[`BaseToast Component Warn renders correctly 1`] = `
           "marginTop": 25,
         },
         Object {
-          "backgroundColor": "#313132",
-          "borderColor": "#FCBA19",
+          "backgroundColor": "#151919",
+          "borderColor": "#F4DD7B",
           "width": 675,
         },
       ]
@@ -692,7 +692,7 @@ exports[`BaseToast Component Warn renders correctly 1`] = `
         style={
           Array [
             Object {
-              "color": "#FCBA19",
+              "color": "#F4DD7B",
               "fontSize": 24,
             },
             Object {
@@ -733,7 +733,7 @@ exports[`BaseToast Component Warn renders correctly 1`] = `
                   "fontWeight": "bold",
                 },
                 Object {
-                  "color": "#FFFFFF",
+                  "color": "#00212D",
                 },
               ],
             ]
@@ -756,7 +756,7 @@ exports[`BaseToast Component Warn renders correctly 1`] = `
                   "marginTop": 10,
                 },
                 Object {
-                  "color": "#FFFFFF",
+                  "color": "#00212D",
                 },
               ],
             ]
@@ -808,7 +808,7 @@ exports[`BaseToast Component Warn renders correctly 1`] = `
           style={
             Array [
               Object {
-                "color": "#FCBA19",
+                "color": "#F4DD7B",
                 "fontSize": 24,
               },
               Object {

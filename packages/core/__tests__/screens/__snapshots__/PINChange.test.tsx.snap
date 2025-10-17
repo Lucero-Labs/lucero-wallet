@@ -12,7 +12,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -29,7 +29,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "height": "100%",
             "justifyContent": "space-between",
             "padding": 20,
@@ -105,8 +105,8 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -140,7 +140,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -168,7 +168,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -196,7 +196,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -224,7 +224,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -252,7 +252,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -280,7 +280,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -308,7 +308,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -336,7 +336,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -364,7 +364,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -392,7 +392,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -420,7 +420,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -580,8 +580,8 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -615,7 +615,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -643,7 +643,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -671,7 +671,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -699,7 +699,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -727,7 +727,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -755,7 +755,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -783,7 +783,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -811,7 +811,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -839,7 +839,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -867,7 +867,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -895,7 +895,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1055,8 +1055,8 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -1090,7 +1090,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1118,7 +1118,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1146,7 +1146,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1174,7 +1174,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1202,7 +1202,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1230,7 +1230,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1258,7 +1258,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1286,7 +1286,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1314,7 +1314,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1342,7 +1342,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1370,7 +1370,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1537,7 +1537,7 @@ exports[`PINChange Screen PIN change renders correctly 1`] = `
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "backgroundColor": "#42803E",
+                "backgroundColor": "#096365",
                 "borderRadius": 4,
                 "opacity": 1,
                 "padding": 16,

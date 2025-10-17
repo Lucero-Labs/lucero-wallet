@@ -4,7 +4,7 @@ exports[`NoNewUpdates Component Renders correctly 1`] = `
 <View
   style={
     Object {
-      "backgroundColor": "#313132",
+      "backgroundColor": "#096365",
       "paddingHorizontal": 20,
       "paddingVertical": 20,
     }
@@ -13,8 +13,8 @@ exports[`NoNewUpdates Component Renders correctly 1`] = `
   <View
     style={
       Object {
-        "backgroundColor": "#313132",
-        "borderColor": "#0099FF",
+        "backgroundColor": "#00212D",
+        "borderColor": "#0086AA",
         "borderRadius": 5,
         "borderWidth": 1,
         "padding": 10,
@@ -40,7 +40,7 @@ exports[`NoNewUpdates Component Renders correctly 1`] = `
         }
       >
         <Icon
-          color="#0099FF"
+          color="#0086AA"
           name="info"
           size={30}
         />

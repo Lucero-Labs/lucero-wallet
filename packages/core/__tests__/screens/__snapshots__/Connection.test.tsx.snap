@@ -54,7 +54,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                 <View
                   style={
                     Object {
-                      "backgroundColor": "#000000",
+                      "backgroundColor": "#00212D",
                       "height": 8,
                       "width": "100%",
                     }
@@ -64,7 +64,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                     collapsable={false}
                     style={
                       Object {
-                        "backgroundColor": "#FCBA19",
+                        "backgroundColor": "#F4DD7B",
                         "bottom": 0,
                         "height": "100%",
                         "left": 0,
@@ -169,7 +169,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                           <View
                             style={
                               Object {
-                                "backgroundColor": "#D3D3D3",
+                                "backgroundColor": "#D086AA",
                                 "borderBottomLeftRadius": 10,
                                 "borderTopLeftRadius": 10,
                                 "width": 40,
@@ -179,7 +179,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                           <View
                             style={
                               Object {
-                                "backgroundColor": "#D3D3D3",
+                                "backgroundColor": "#D086AA",
                                 "borderRadius": 10,
                                 "height": 90,
                                 "marginLeft": -52.5,
@@ -202,7 +202,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -218,7 +218,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -234,7 +234,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -251,7 +251,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -296,7 +296,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                           <View
                             style={
                               Object {
-                                "backgroundColor": "#D3D3D3",
+                                "backgroundColor": "#D086AA",
                                 "borderBottomLeftRadius": 10,
                                 "borderTopLeftRadius": 10,
                                 "width": 40,
@@ -306,7 +306,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                           <View
                             style={
                               Object {
-                                "backgroundColor": "#D3D3D3",
+                                "backgroundColor": "#D086AA",
                                 "borderRadius": 10,
                                 "height": 90,
                                 "marginLeft": -52.5,
@@ -329,7 +329,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -345,7 +345,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -361,7 +361,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -378,7 +378,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                               style={
                                 Array [
                                   Object {
-                                    "backgroundColor": "#D3D3D3",
+                                    "backgroundColor": "#D086AA",
                                     "borderRadius": 10,
                                     "height": 30,
                                     "marginVertical": 5,
@@ -434,7 +434,7 @@ exports[`Connection Screen No connection, show to proof 1`] = `
                       onStartShouldSetResponder={[Function]}
                       style={
                         Object {
-                          "backgroundColor": "#42803E",
+                          "backgroundColor": "#096365",
                           "borderRadius": 4,
                           "opacity": 1,
                           "padding": 16,
@@ -573,7 +573,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "paddingBottom": 26,
                 "paddingHorizontal": 25,
                 "paddingVertical": 16,
@@ -773,7 +773,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
           <View
             style={
               Object {
-                "backgroundColor": "#000000",
+                "backgroundColor": "#00212D",
               }
             }
           >
@@ -1168,7 +1168,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "paddingHorizontal": 25,
                 "paddingTop": 16,
               }
@@ -1266,7 +1266,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
               style={
                 Array [
                   Object {
-                    "borderBottomColor": "#000000",
+                    "borderBottomColor": "#00212D",
                     "borderBottomWidth": 2,
                     "paddingTop": 12,
                   },
@@ -1284,7 +1284,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "paddingHorizontal": 25,
                 "paddingTop": 16,
               }
@@ -1382,7 +1382,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
               style={
                 Array [
                   Object {
-                    "borderBottomColor": "#000000",
+                    "borderBottomColor": "#00212D",
                     "borderBottomWidth": 2,
                     "paddingTop": 12,
                   },
@@ -1400,7 +1400,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "paddingHorizontal": 25,
                 "paddingTop": 16,
               }
@@ -1498,7 +1498,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
               style={
                 Array [
                   Object {
-                    "borderBottomColor": "#000000",
+                    "borderBottomColor": "#00212D",
                     "borderBottomWidth": 2,
                     "paddingTop": 12,
                   },
@@ -1516,7 +1516,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
           <View
             style={
               Object {
-                "backgroundColor": "#000000",
+                "backgroundColor": "#00212D",
                 "height": "100%",
               }
             }
@@ -1524,7 +1524,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
             <View
               style={
                 Object {
-                  "backgroundColor": "#313132",
+                  "backgroundColor": "#096365",
                   "paddingBottom": 26,
                   "paddingHorizontal": 25,
                   "paddingVertical": 16,
@@ -1570,7 +1570,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
                   onStartShouldSetResponder={[Function]}
                   style={
                     Object {
-                      "backgroundColor": "#42803E",
+                      "backgroundColor": "#096365",
                       "borderRadius": 4,
                       "opacity": 1,
                       "padding": 16,
@@ -1654,7 +1654,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
                   onStartShouldSetResponder={[Function]}
                   style={
                     Object {
-                      "borderColor": "#42803E",
+                      "borderColor": "#096365",
                       "borderRadius": 4,
                       "borderWidth": 2,
                       "opacity": 1,
@@ -1683,7 +1683,7 @@ exports[`Connection Screen Valid goal code aries.vc.issue extracted, show to off
                           },
                           Array [
                             Object {
-                              "color": "#42803E",
+                              "color": "#096365",
                               "fontSize": 18,
                               "fontWeight": "bold",
                               "textAlign": "center",

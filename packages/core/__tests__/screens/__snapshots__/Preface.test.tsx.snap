@@ -27,7 +27,7 @@ exports[`Preface Screen Button enabled by checkbox being checked 1`] = `
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "height": "100%",
             "justifyContent": "space-between",
             "padding": 20,
@@ -144,7 +144,7 @@ exports[`Preface Screen Button enabled by checkbox being checked 1`] = `
                 style={
                   Array [
                     Object {
-                      "color": "#42803E",
+                      "color": "#096365",
                       "fontSize": 36,
                     },
                     undefined,
@@ -227,7 +227,7 @@ exports[`Preface Screen Button enabled by checkbox being checked 1`] = `
               onStartShouldSetResponder={[Function]}
               style={
                 Object {
-                  "backgroundColor": "#42803E",
+                  "backgroundColor": "#096365",
                   "borderRadius": 4,
                   "opacity": 1,
                   "padding": 16,
@@ -306,7 +306,7 @@ exports[`Preface Screen Renders correctly 1`] = `
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "height": "100%",
             "justifyContent": "space-between",
             "padding": 20,
@@ -423,7 +423,7 @@ exports[`Preface Screen Renders correctly 1`] = `
                 style={
                   Array [
                     Object {
-                      "color": "#42803E",
+                      "color": "#096365",
                       "fontSize": 36,
                     },
                     undefined,
@@ -506,7 +506,7 @@ exports[`Preface Screen Renders correctly 1`] = `
               onStartShouldSetResponder={[Function]}
               style={
                 Object {
-                  "backgroundColor": "rgba(53, 130, 63, 0.35)",
+                  "backgroundColor": "rgba(9, 99, 101, 0.35)",
                   "borderRadius": 4,
                   "opacity": 1,
                   "padding": 16,

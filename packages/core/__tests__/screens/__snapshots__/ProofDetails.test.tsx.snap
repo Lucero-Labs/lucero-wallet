@@ -120,7 +120,7 @@ exports[`ProofDetails Screen renders correctly with an unverified proof Unverifi
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "backgroundColor": "#42803E",
+                "backgroundColor": "#096365",
                 "borderRadius": 4,
                 "opacity": 1,
                 "padding": 16,
@@ -205,7 +205,7 @@ exports[`ProofDetails Screen renders correctly with an unverified proof Unverifi
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "borderColor": "#42803E",
+                "borderColor": "#096365",
                 "borderRadius": 4,
                 "borderWidth": 2,
                 "opacity": 1,
@@ -234,7 +234,7 @@ exports[`ProofDetails Screen renders correctly with an unverified proof Unverifi
                     },
                     Array [
                       Object {
-                        "color": "#42803E",
+                        "color": "#096365",
                         "fontSize": 18,
                         "fontWeight": "bold",
                         "textAlign": "center",
@@ -302,8 +302,8 @@ exports[`ProofDetails Screen with a verified proof record renders correctly when
               Object {
                 "alignItems": "center",
                 "alignSelf": "center",
-                "backgroundColor": "#313132",
-                "borderColor": "#0099FF",
+                "backgroundColor": "#00212D",
+                "borderColor": "#0086AA",
                 "borderRadius": 50,
                 "borderWidth": 3,
                 "height": 100,
@@ -400,7 +400,7 @@ exports[`ProofDetails Screen with a verified proof record renders correctly when
                         "shadowOpacity": 0.3,
                       },
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                       },
                       Object {
                         "elevation": 5,
@@ -777,7 +777,7 @@ exports[`ProofDetails Screen with a verified proof record renders correctly when
               onStartShouldSetResponder={[Function]}
               style={
                 Object {
-                  "backgroundColor": "#42803E",
+                  "backgroundColor": "#096365",
                   "borderRadius": 4,
                   "opacity": 1,
                   "padding": 16,
@@ -854,7 +854,7 @@ exports[`ProofDetails Screen with a verified proof record renders correctly when
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "borderColor": "#42803E",
+                "borderColor": "#096365",
                 "borderRadius": 4,
                 "borderWidth": 2,
                 "opacity": 1,
@@ -883,7 +883,7 @@ exports[`ProofDetails Screen with a verified proof record renders correctly when
                     },
                     Array [
                       Object {
-                        "color": "#42803E",
+                        "color": "#096365",
                         "fontSize": 18,
                         "fontWeight": "bold",
                         "textAlign": "center",
@@ -1019,7 +1019,7 @@ exports[`ProofDetails Screen with a verified proof record renders correctly when
                         "shadowOpacity": 0.3,
                       },
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                       },
                       Object {
                         "elevation": 5,

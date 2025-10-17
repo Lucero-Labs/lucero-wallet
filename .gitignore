@@ -177,3 +177,4 @@ lib/
 **/.xcode.env.local
 **/app/vendor/bundle/**
 samples/app/.expo/
+samples/app/.expo/

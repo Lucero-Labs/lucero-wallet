@@ -12,7 +12,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -29,7 +29,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "height": "100%",
             "justifyContent": "space-between",
             "padding": 20,
@@ -137,8 +137,8 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -172,7 +172,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -200,7 +200,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -228,7 +228,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -256,7 +256,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -284,7 +284,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -312,7 +312,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -340,7 +340,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -368,7 +368,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -396,7 +396,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -424,7 +424,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -452,7 +452,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -597,7 +597,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
                   "fontWeight": "bold",
                 },
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontSize": 20,
                 },
               ]
@@ -647,7 +647,7 @@ exports[`PINEnter Screen PIN Enter renders correctly 1`] = `
               onStartShouldSetResponder={[Function]}
               style={
                 Object {
-                  "backgroundColor": "#42803E",
+                  "backgroundColor": "#096365",
                   "borderRadius": 4,
                   "opacity": 1,
                   "padding": 16,
@@ -732,7 +732,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -749,7 +749,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
       <View
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "height": "100%",
             "justifyContent": "space-between",
             "padding": 20,
@@ -857,8 +857,8 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#313132",
-                  "borderColor": "#FFFFFFFF",
+                  "backgroundColor": "#096365",
+                  "borderColor": "#7CC3C4",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "flexDirection": "row",
@@ -892,7 +892,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -920,7 +920,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -948,7 +948,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -976,7 +976,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1004,7 +1004,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1032,7 +1032,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1060,7 +1060,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1088,7 +1088,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1116,7 +1116,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1144,7 +1144,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1172,7 +1172,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                     onLayout={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#313132",
+                        "backgroundColor": "#096365",
                         "height": 48,
                         "paddingHorizontal": 2,
                       }
@@ -1317,7 +1317,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
                   "fontWeight": "bold",
                 },
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontSize": 20,
                 },
               ]
@@ -1367,7 +1367,7 @@ exports[`PINEnter Screen PIN Enter renders correctly when logged out message is 
               onStartShouldSetResponder={[Function]}
               style={
                 Object {
-                  "backgroundColor": "#42803E",
+                  "backgroundColor": "#096365",
                   "borderRadius": 4,
                   "opacity": 1,
                   "padding": 16,

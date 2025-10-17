@@ -4,8 +4,8 @@ exports[`InfoBox Component Renders correctly as Error 1`] = `
 <View
   style={
     Object {
-      "backgroundColor": "#313132",
-      "borderColor": "#D8292F",
+      "backgroundColor": "#151919",
+      "borderColor": "#DF5141",
       "borderRadius": 5,
       "borderWidth": 1,
       "minWidth": 700,
@@ -42,7 +42,7 @@ exports[`InfoBox Component Renders correctly as Error 1`] = `
         style={
           Array [
             Object {
-              "color": "#D8292F",
+              "color": "#DF5141",
               "fontSize": 30,
             },
             undefined,
@@ -155,7 +155,7 @@ exports[`InfoBox Component Renders correctly as Error 1`] = `
                   "fontWeight": "bold",
                 },
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontWeight": "normal",
                 },
               ]
@@ -170,7 +170,7 @@ exports[`InfoBox Component Renders correctly as Error 1`] = `
             style={
               Array [
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontSize": 30,
                 },
                 undefined,
@@ -226,7 +226,7 @@ exports[`InfoBox Component Renders correctly as Error 1`] = `
           onStartShouldSetResponder={[Function]}
           style={
             Object {
-              "backgroundColor": "#42803E",
+              "backgroundColor": "#096365",
               "borderRadius": 4,
               "opacity": 1,
               "padding": 16,
@@ -280,8 +280,8 @@ exports[`InfoBox Component Renders correctly as Info 1`] = `
 <View
   style={
     Object {
-      "backgroundColor": "#313132",
-      "borderColor": "#0099FF",
+      "backgroundColor": "#00212D",
+      "borderColor": "#0086AA",
       "borderRadius": 5,
       "borderWidth": 1,
       "minWidth": 700,
@@ -318,7 +318,7 @@ exports[`InfoBox Component Renders correctly as Info 1`] = `
         style={
           Array [
             Object {
-              "color": "#0099FF",
+              "color": "#0086AA",
               "fontSize": 30,
             },
             undefined,
@@ -431,7 +431,7 @@ exports[`InfoBox Component Renders correctly as Info 1`] = `
                   "fontWeight": "bold",
                 },
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontWeight": "normal",
                 },
               ]
@@ -446,7 +446,7 @@ exports[`InfoBox Component Renders correctly as Info 1`] = `
             style={
               Array [
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontSize": 30,
                 },
                 undefined,
@@ -502,7 +502,7 @@ exports[`InfoBox Component Renders correctly as Info 1`] = `
           onStartShouldSetResponder={[Function]}
           style={
             Object {
-              "backgroundColor": "#42803E",
+              "backgroundColor": "#096365",
               "borderRadius": 4,
               "opacity": 1,
               "padding": 16,
@@ -556,8 +556,8 @@ exports[`InfoBox Component Renders correctly as Success 1`] = `
 <View
   style={
     Object {
-      "backgroundColor": "#313132",
-      "borderColor": "#2E8540",
+      "backgroundColor": "#096365",
+      "borderColor": "#7CC3C4",
       "borderRadius": 5,
       "borderWidth": 1,
       "minWidth": 700,
@@ -594,7 +594,7 @@ exports[`InfoBox Component Renders correctly as Success 1`] = `
         style={
           Array [
             Object {
-              "color": "#2E8540",
+              "color": "#7CC3C4",
               "fontSize": 30,
             },
             undefined,
@@ -707,7 +707,7 @@ exports[`InfoBox Component Renders correctly as Success 1`] = `
                   "fontWeight": "bold",
                 },
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontWeight": "normal",
                 },
               ]
@@ -722,7 +722,7 @@ exports[`InfoBox Component Renders correctly as Success 1`] = `
             style={
               Array [
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontSize": 30,
                 },
                 undefined,
@@ -778,7 +778,7 @@ exports[`InfoBox Component Renders correctly as Success 1`] = `
           onStartShouldSetResponder={[Function]}
           style={
             Object {
-              "backgroundColor": "#42803E",
+              "backgroundColor": "#096365",
               "borderRadius": 4,
               "opacity": 1,
               "padding": 16,
@@ -832,8 +832,8 @@ exports[`InfoBox Component Renders correctly as Warning 1`] = `
 <View
   style={
     Object {
-      "backgroundColor": "#313132",
-      "borderColor": "#FCBA19",
+      "backgroundColor": "#151919",
+      "borderColor": "#F4DD7B",
       "borderRadius": 5,
       "borderWidth": 1,
       "minWidth": 700,
@@ -870,7 +870,7 @@ exports[`InfoBox Component Renders correctly as Warning 1`] = `
         style={
           Array [
             Object {
-              "color": "#FCBA19",
+              "color": "#F4DD7B",
               "fontSize": 30,
             },
             undefined,
@@ -896,7 +896,7 @@ exports[`InfoBox Component Renders correctly as Warning 1`] = `
             },
             Object {
               "alignSelf": "center",
-              "color": "#FFFFFF",
+              "color": "#00212D",
               "flexShrink": 1,
               "marginLeft": 7,
             },
@@ -983,7 +983,7 @@ exports[`InfoBox Component Renders correctly as Warning 1`] = `
                   "fontWeight": "bold",
                 },
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontWeight": "normal",
                 },
               ]
@@ -998,7 +998,7 @@ exports[`InfoBox Component Renders correctly as Warning 1`] = `
             style={
               Array [
                 Object {
-                  "color": "#42803E",
+                  "color": "#0086AA",
                   "fontSize": 30,
                 },
                 undefined,
@@ -1054,7 +1054,7 @@ exports[`InfoBox Component Renders correctly as Warning 1`] = `
           onStartShouldSetResponder={[Function]}
           style={
             Object {
-              "backgroundColor": "#42803E",
+              "backgroundColor": "#096365",
               "borderRadius": 4,
               "opacity": 1,
               "padding": 16,

@@ -285,7 +285,7 @@ exports[`TogglePushNotification Screen Push notification screen renders correctl
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -293,14 +293,14 @@ exports[`TogglePushNotification Screen Push notification screen renders correctl
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PushNotificationSwitch"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>

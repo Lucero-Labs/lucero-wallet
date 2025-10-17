@@ -5,12 +5,12 @@ exports[`FauxHeader Component renders correctly 1`] = `
   style={
     Object {
       "alignItems": "stretch",
-      "backgroundColor": "#42803E",
+      "backgroundColor": "#096365",
       "borderWidth": 0,
       "elevation": 0,
       "flexDirection": "row",
       "minHeight": 44,
-      "shadowColor": "#000000",
+      "shadowColor": "#00212D",
       "shadowOffset": Object {
         "height": 6,
         "width": 0,

@@ -111,7 +111,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
     stickyHeaderIndices={Array []}
     style={
       Object {
-        "backgroundColor": "#000000",
+        "backgroundColor": "#00212D",
       }
     }
     viewabilityConfigCallbackPairs={Array []}
@@ -182,7 +182,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
                     "fontWeight": "normal",
                   },
                   Object {
-                    "color": "#000000",
+                    "color": "#00212D",
                     "fontSize": 16,
                     "fontWeight": "bold",
                     "marginBottom": 4,
@@ -203,7 +203,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
                     "fontWeight": "normal",
                   },
                   Object {
-                    "color": "#000000",
+                    "color": "#00212D",
                     "fontSize": 16,
                     "fontWeight": "normal",
                     "marginBottom": 4,
@@ -231,7 +231,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
                     "fontSize": 12,
                   },
                   Object {
-                    "color": "#000000",
+                    "color": "#00212D",
                     "fontSize": 36,
                   },
                   Object {
@@ -313,7 +313,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
                     "fontWeight": "normal",
                   },
                   Object {
-                    "color": "#000000",
+                    "color": "#00212D",
                     "fontSize": 16,
                     "fontWeight": "bold",
                     "marginBottom": 4,
@@ -334,7 +334,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
                     "fontWeight": "normal",
                   },
                   Object {
-                    "color": "#000000",
+                    "color": "#00212D",
                     "fontSize": 16,
                     "fontWeight": "normal",
                     "marginBottom": 4,
@@ -354,7 +354,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
                     "fontWeight": "normal",
                   },
                   Object {
-                    "color": "#606060",
+                    "color": "#7CC3C4",
                     "fontSize": 12,
                   },
                 ]
@@ -380,7 +380,7 @@ exports[`ListProofRequests Component Renders correctly 1`] = `
                     "fontSize": 12,
                   },
                   Object {
-                    "color": "#000000",
+                    "color": "#00212D",
                     "fontSize": 36,
                   },
                   Object {

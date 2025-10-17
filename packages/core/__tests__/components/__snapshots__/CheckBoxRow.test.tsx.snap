@@ -61,7 +61,7 @@ exports[`CheckBoxRow Component Renders correctly 1`] = `
       style={
         Array [
           Object {
-            "color": "#42803E",
+            "color": "#096365",
             "fontSize": 36,
           },
           undefined,

@@ -95,7 +95,7 @@ exports[`ScanHelp Screen Renders correctly 1`] = `
             Array [
               Object {
                 "alignSelf": "flex-start",
-                "color": "#42803E",
+                "color": "#0086AA",
                 "textDecorationLine": "underline",
               },
               Object {

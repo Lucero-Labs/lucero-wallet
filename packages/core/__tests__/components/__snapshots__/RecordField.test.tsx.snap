@@ -4,7 +4,7 @@ exports[`RecordField Component Shown binary field should render a binary field 1
 <View
   style={
     Object {
-      "backgroundColor": "#313132",
+      "backgroundColor": "#096365",
       "paddingHorizontal": 25,
       "paddingTop": 16,
     }
@@ -137,7 +137,7 @@ exports[`RecordField Component Shown binary field should render a binary field 1
     style={
       Array [
         Object {
-          "borderBottomColor": "#000000",
+          "borderBottomColor": "#00212D",
           "borderBottomWidth": 2,
           "paddingTop": 12,
         },
@@ -152,7 +152,7 @@ exports[`RecordField Component Shown date field should render a date field 1`] =
 <View
   style={
     Object {
-      "backgroundColor": "#313132",
+      "backgroundColor": "#096365",
       "paddingHorizontal": 25,
       "paddingTop": 16,
     }
@@ -250,7 +250,7 @@ exports[`RecordField Component Shown date field should render a date field 1`] =
     style={
       Array [
         Object {
-          "borderBottomColor": "#000000",
+          "borderBottomColor": "#00212D",
           "borderBottomWidth": 2,
           "paddingTop": 12,
         },

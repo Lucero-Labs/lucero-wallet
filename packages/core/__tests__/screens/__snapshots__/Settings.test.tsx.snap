@@ -12,7 +12,7 @@ exports[`Settings Screen Renders correctly 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "width": "100%",
     }
   }
@@ -47,7 +47,7 @@ exports[`Settings Screen Renders correctly 1`] = `
               "action": [Function],
               "name": "edit",
               "style": Object {
-                "color": "#42803E",
+                "color": "#096365",
               },
               "testID": "com.ariesbifold:id/EditWalletName",
             },
@@ -138,7 +138,7 @@ exports[`Settings Screen Renders correctly 1`] = `
           style={
             Array [
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               },
@@ -220,7 +220,7 @@ exports[`Settings Screen Renders correctly 1`] = `
             horizontal={true}
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               }
@@ -310,7 +310,7 @@ exports[`Settings Screen Renders correctly 1`] = `
                           "fontWeight": "normal",
                         },
                         Object {
-                          "color": "#42803E",
+                          "color": "#0086AA",
                         },
                       ],
                     ]
@@ -322,14 +322,14 @@ exports[`Settings Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
               }
             }
           >
             <View
               style={
                 Object {
-                  "borderBottomColor": "#000000",
+                  "borderBottomColor": "#00212D",
                   "borderBottomWidth": 1,
                   "marginHorizontal": 25,
                 }
@@ -353,7 +353,7 @@ exports[`Settings Screen Renders correctly 1`] = `
             horizontal={true}
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               }
@@ -443,7 +443,7 @@ exports[`Settings Screen Renders correctly 1`] = `
                           "fontWeight": "normal",
                         },
                         Object {
-                          "color": "#42803E",
+                          "color": "#0086AA",
                         },
                       ],
                     ]
@@ -475,7 +475,7 @@ exports[`Settings Screen Renders correctly 1`] = `
           style={
             Array [
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               },
@@ -557,7 +557,7 @@ exports[`Settings Screen Renders correctly 1`] = `
             horizontal={true}
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               }
@@ -647,7 +647,7 @@ exports[`Settings Screen Renders correctly 1`] = `
                           "fontWeight": "normal",
                         },
                         Object {
-                          "color": "#42803E",
+                          "color": "#0086AA",
                         },
                       ],
                     ]
@@ -661,14 +661,14 @@ exports[`Settings Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
               }
             }
           >
             <View
               style={
                 Object {
-                  "borderBottomColor": "#000000",
+                  "borderBottomColor": "#00212D",
                   "borderBottomWidth": 1,
                   "marginHorizontal": 25,
                 }
@@ -692,7 +692,7 @@ exports[`Settings Screen Renders correctly 1`] = `
             horizontal={true}
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               }
@@ -782,7 +782,7 @@ exports[`Settings Screen Renders correctly 1`] = `
                           "fontWeight": "normal",
                         },
                         Object {
-                          "color": "#42803E",
+                          "color": "#0086AA",
                         },
                       ],
                     ]
@@ -794,14 +794,14 @@ exports[`Settings Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
               }
             }
           >
             <View
               style={
                 Object {
-                  "borderBottomColor": "#000000",
+                  "borderBottomColor": "#00212D",
                   "borderBottomWidth": 1,
                   "marginHorizontal": 25,
                 }
@@ -825,7 +825,7 @@ exports[`Settings Screen Renders correctly 1`] = `
             horizontal={true}
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               }
@@ -915,7 +915,7 @@ exports[`Settings Screen Renders correctly 1`] = `
                           "fontWeight": "normal",
                         },
                         Object {
-                          "color": "#42803E",
+                          "color": "#0086AA",
                         },
                       ],
                     ]
@@ -929,14 +929,14 @@ exports[`Settings Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
               }
             }
           >
             <View
               style={
                 Object {
-                  "borderBottomColor": "#000000",
+                  "borderBottomColor": "#00212D",
                   "borderBottomWidth": 1,
                   "marginHorizontal": 25,
                 }
@@ -960,7 +960,7 @@ exports[`Settings Screen Renders correctly 1`] = `
             horizontal={true}
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               }
@@ -1050,7 +1050,7 @@ exports[`Settings Screen Renders correctly 1`] = `
                           "fontWeight": "normal",
                         },
                         Object {
-                          "color": "#42803E",
+                          "color": "#0086AA",
                         },
                       ],
                     ]
@@ -1064,14 +1064,14 @@ exports[`Settings Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
               }
             }
           >
             <View
               style={
                 Object {
-                  "borderBottomColor": "#000000",
+                  "borderBottomColor": "#00212D",
                   "borderBottomWidth": 1,
                   "marginHorizontal": 25,
                 }
@@ -1095,7 +1095,7 @@ exports[`Settings Screen Renders correctly 1`] = `
             horizontal={true}
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexGrow": 1,
                 "paddingVertical": 24,
               }
@@ -1185,7 +1185,7 @@ exports[`Settings Screen Renders correctly 1`] = `
                           "fontWeight": "normal",
                         },
                         Object {
-                          "color": "#42803E",
+                          "color": "#0086AA",
                         },
                       ],
                     ]
@@ -1197,14 +1197,14 @@ exports[`Settings Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
               }
             }
           >
             <View
               style={
                 Object {
-                  "borderBottomColor": "#000000",
+                  "borderBottomColor": "#00212D",
                   "borderBottomWidth": 1,
                   "marginHorizontal": 25,
                 }

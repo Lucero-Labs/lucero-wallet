@@ -28,7 +28,7 @@ exports[`AlertModal Component Renders correctly 1`] = `
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 33, 45, 0.5)",
           "flex": 1,
           "justifyContent": "center",
           "padding": 20,
@@ -38,8 +38,8 @@ exports[`AlertModal Component Renders correctly 1`] = `
       <View
         style={
           Object {
-            "backgroundColor": "#313132",
-            "borderColor": "#0099FF",
+            "backgroundColor": "#00212D",
+            "borderColor": "#0086AA",
             "borderRadius": 5,
             "borderWidth": 1,
             "minWidth": 700,
@@ -76,7 +76,7 @@ exports[`AlertModal Component Renders correctly 1`] = `
               style={
                 Array [
                   Object {
-                    "color": "#0099FF",
+                    "color": "#0086AA",
                     "fontSize": 30,
                   },
                   undefined,
@@ -185,7 +185,7 @@ exports[`AlertModal Component Renders correctly 1`] = `
                 onStartShouldSetResponder={[Function]}
                 style={
                   Object {
-                    "backgroundColor": "#42803E",
+                    "backgroundColor": "#096365",
                     "borderRadius": 4,
                     "opacity": 1,
                     "padding": 16,

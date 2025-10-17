@@ -12,7 +12,7 @@ exports[`PINExplainer Screen Renders correctly 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -280,7 +280,7 @@ exports[`PINExplainer Screen Renders correctly 1`] = `
       onStartShouldSetResponder={[Function]}
       style={
         Object {
-          "backgroundColor": "#42803E",
+          "backgroundColor": "#096365",
           "borderRadius": 4,
           "opacity": 1,
           "padding": 16,

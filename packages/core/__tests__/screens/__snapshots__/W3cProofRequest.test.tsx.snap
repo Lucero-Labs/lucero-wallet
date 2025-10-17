@@ -124,8 +124,8 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
             <View
               style={
                 Object {
-                  "backgroundColor": "#313132",
-                  "borderColor": "#D8292F",
+                  "backgroundColor": "#151919",
+                  "borderColor": "#DF5141",
                   "borderRadius": 5,
                   "borderWidth": 1,
                   "marginTop": 16,
@@ -157,7 +157,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                     style={
                       Array [
                         Object {
-                          "color": "#D8292F",
+                          "color": "#DF5141",
                           "fontSize": 30,
                         },
                         undefined,
@@ -212,7 +212,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                             "fontWeight": "normal",
                           },
                           Object {
-                            "color": "#42803E",
+                            "color": "#0086AA",
                             "fontWeight": "normal",
                           },
                         ]
@@ -231,7 +231,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
             <View
               style={
                 Object {
-                  "borderColor": "#D3D3D3",
+                  "borderColor": "#D086AA",
                   "borderWidth": 1,
                   "marginTop": 20,
                   "width": "auto",
@@ -370,7 +370,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                           "shadowOpacity": 0.3,
                         },
                         Object {
-                          "backgroundColor": "#313132",
+                          "backgroundColor": "#096365",
                         },
                         Object {
                           "elevation": 5,
@@ -410,7 +410,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                       onStartShouldSetResponder={[Function]}
                       style={
                         Object {
-                          "backgroundColor": "#313132",
+                          "backgroundColor": "#096365",
                           "borderRadius": 10,
                           "opacity": 1,
                           "shadowColor": "#000",
@@ -576,7 +576,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                                       "fontSize": 30,
                                     },
                                     Object {
-                                      "color": "#D8292F",
+                                      "color": "#DF5141",
                                     },
                                     Object {
                                       "fontFamily": "Material Icons",
@@ -599,7 +599,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                                       "fontWeight": "normal",
                                     },
                                     Object {
-                                      "color": "#D8292F",
+                                      "color": "#DF5141",
                                       "fontSize": 18,
                                       "fontWeight": "normal",
                                     },
@@ -681,7 +681,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                                       style={
                                         Array [
                                           Object {
-                                            "color": "#D8292F",
+                                            "color": "#DF5141",
                                             "fontSize": 18,
                                           },
                                           Object {
@@ -782,7 +782,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
               <View
                 style={
                   Object {
-                    "borderColor": "#D3D3D3",
+                    "borderColor": "#D086AA",
                     "borderWidth": 1,
                     "marginTop": 20,
                     "width": "auto",
@@ -969,7 +969,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                           "shadowOpacity": 0.3,
                         },
                         Object {
-                          "backgroundColor": "#313132",
+                          "backgroundColor": "#096365",
                         },
                         Object {
                           "elevation": 5,
@@ -1009,7 +1009,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
                       onStartShouldSetResponder={[Function]}
                       style={
                         Object {
-                          "backgroundColor": "#313132",
+                          "backgroundColor": "#096365",
                           "borderRadius": 10,
                           "opacity": 1,
                           "shadowColor": "#000",
@@ -1501,7 +1501,7 @@ exports[`displays a proof request screen ProofRequest Screen, W3C displays a pro
               onStartShouldSetResponder={[Function]}
               style={
                 Object {
-                  "backgroundColor": "#42803E",
+                  "backgroundColor": "#096365",
                   "borderRadius": 4,
                   "opacity": 1,
                   "padding": 16,

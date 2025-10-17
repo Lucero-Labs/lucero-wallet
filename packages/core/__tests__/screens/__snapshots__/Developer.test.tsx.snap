@@ -125,7 +125,7 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -133,14 +133,14 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/VerifierCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -227,7 +227,7 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -235,14 +235,14 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/AcceptDevCredentialsSwitchElement"
-            thumbTintColor="#42803E"
-            tintColor="#D3D3D3"
+            thumbTintColor="#096365"
+            tintColor="#D086AA"
             value={true}
           />
         </View>
@@ -328,7 +328,7 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -336,14 +336,14 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ConnectionInviterCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -429,7 +429,7 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -437,14 +437,14 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/DevVerifierTemplatesSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -530,7 +530,7 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -538,14 +538,14 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/EnableWalletNamingSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -631,7 +631,7 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -639,14 +639,14 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PreventAutoLockSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -732,7 +732,7 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -740,14 +740,14 @@ exports[`Developer Screen acceptDevCredentials can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ShareableLinkSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -882,7 +882,7 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -890,14 +890,14 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/VerifierCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -984,7 +984,7 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -992,14 +992,14 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/AcceptDevCredentialsSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1085,7 +1085,7 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1093,14 +1093,14 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ConnectionInviterCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1186,7 +1186,7 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1194,14 +1194,14 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/DevVerifierTemplatesSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1287,7 +1287,7 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1295,14 +1295,14 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/EnableWalletNamingSwitchElement"
-            thumbTintColor="#42803E"
-            tintColor="#D3D3D3"
+            thumbTintColor="#096365"
+            tintColor="#D086AA"
             value={true}
           />
         </View>
@@ -1388,7 +1388,7 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1396,14 +1396,14 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PreventAutoLockSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1489,7 +1489,7 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1497,14 +1497,14 @@ exports[`Developer Screen enableWalletNaming can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ShareableLinkSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1639,7 +1639,7 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1647,14 +1647,14 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/VerifierCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1741,7 +1741,7 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1749,14 +1749,14 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/AcceptDevCredentialsSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1842,7 +1842,7 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1850,14 +1850,14 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ConnectionInviterCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -1943,7 +1943,7 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -1951,14 +1951,14 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/DevVerifierTemplatesSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2044,7 +2044,7 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2052,14 +2052,14 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/EnableWalletNamingSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2145,7 +2145,7 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2153,14 +2153,14 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PreventAutoLockSwitchElement"
-            thumbTintColor="#42803E"
-            tintColor="#D3D3D3"
+            thumbTintColor="#096365"
+            tintColor="#D086AA"
             value={true}
           />
         </View>
@@ -2246,7 +2246,7 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2254,14 +2254,14 @@ exports[`Developer Screen preventAutoLock can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ShareableLinkSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2396,7 +2396,7 @@ exports[`Developer Screen screen renders correctly 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2404,14 +2404,14 @@ exports[`Developer Screen screen renders correctly 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/VerifierCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2498,7 +2498,7 @@ exports[`Developer Screen screen renders correctly 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2506,14 +2506,14 @@ exports[`Developer Screen screen renders correctly 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/AcceptDevCredentialsSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2599,7 +2599,7 @@ exports[`Developer Screen screen renders correctly 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2607,14 +2607,14 @@ exports[`Developer Screen screen renders correctly 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ConnectionInviterCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2700,7 +2700,7 @@ exports[`Developer Screen screen renders correctly 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2708,14 +2708,14 @@ exports[`Developer Screen screen renders correctly 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/DevVerifierTemplatesSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2801,7 +2801,7 @@ exports[`Developer Screen screen renders correctly 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2809,14 +2809,14 @@ exports[`Developer Screen screen renders correctly 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/EnableWalletNamingSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -2902,7 +2902,7 @@ exports[`Developer Screen screen renders correctly 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -2910,14 +2910,14 @@ exports[`Developer Screen screen renders correctly 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PreventAutoLockSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3003,7 +3003,7 @@ exports[`Developer Screen screen renders correctly 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3011,14 +3011,14 @@ exports[`Developer Screen screen renders correctly 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ShareableLinkSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3153,7 +3153,7 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3161,14 +3161,14 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/VerifierCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3255,7 +3255,7 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3263,14 +3263,14 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/AcceptDevCredentialsSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3356,7 +3356,7 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3364,14 +3364,14 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ConnectionInviterCapabilitySwitchElement"
-            thumbTintColor="#42803E"
-            tintColor="#D3D3D3"
+            thumbTintColor="#096365"
+            tintColor="#D086AA"
             value={true}
           />
         </View>
@@ -3457,7 +3457,7 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3465,14 +3465,14 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/DevVerifierTemplatesSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3558,7 +3558,7 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3566,14 +3566,14 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/EnableWalletNamingSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3659,7 +3659,7 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3667,14 +3667,14 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PreventAutoLockSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3760,7 +3760,7 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3768,14 +3768,14 @@ exports[`Developer Screen useConnectionInviterCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ShareableLinkSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -3910,7 +3910,7 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -3918,14 +3918,14 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/VerifierCapabilitySwitchElement"
-            thumbTintColor="#42803E"
-            tintColor="#D3D3D3"
+            thumbTintColor="#096365"
+            tintColor="#D086AA"
             value={true}
           />
         </View>
@@ -4012,7 +4012,7 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4020,14 +4020,14 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/AcceptDevCredentialsSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -4113,7 +4113,7 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4121,14 +4121,14 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ConnectionInviterCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -4214,7 +4214,7 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4222,14 +4222,14 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/DevVerifierTemplatesSwitchElement"
-            thumbTintColor="#42803E"
-            tintColor="#D3D3D3"
+            thumbTintColor="#096365"
+            tintColor="#D086AA"
             value={true}
           />
         </View>
@@ -4315,7 +4315,7 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4323,14 +4323,14 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/EnableWalletNamingSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -4416,7 +4416,7 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4424,14 +4424,14 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PreventAutoLockSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -4517,7 +4517,7 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4525,14 +4525,14 @@ exports[`Developer Screen useDevVerifierTemplates can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ShareableLinkSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -4667,7 +4667,7 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4675,14 +4675,14 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/VerifierCapabilitySwitchElement"
-            thumbTintColor="#42803E"
-            tintColor="#D3D3D3"
+            thumbTintColor="#096365"
+            tintColor="#D086AA"
             value={true}
           />
         </View>
@@ -4769,7 +4769,7 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4777,14 +4777,14 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/AcceptDevCredentialsSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -4870,7 +4870,7 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4878,14 +4878,14 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ConnectionInviterCapabilitySwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -4971,7 +4971,7 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -4979,14 +4979,14 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/DevVerifierTemplatesSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -5072,7 +5072,7 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -5080,14 +5080,14 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/EnableWalletNamingSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -5173,7 +5173,7 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -5181,14 +5181,14 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/PreventAutoLockSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>
@@ -5274,7 +5274,7 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
             onChange={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="rgba(53, 130, 63, 0.35)"
+            onTintColor="rgba(9, 99, 101, 0.35)"
             style={
               Array [
                 Object {
@@ -5282,14 +5282,14 @@ exports[`Developer Screen useVerifierCapability can be toggled 1`] = `
                   "width": 51,
                 },
                 Object {
-                  "backgroundColor": "#D3D3D3",
+                  "backgroundColor": "#D086AA",
                   "borderRadius": 16,
                 },
               ]
             }
             testID="com.ariesbifold:id/ShareableLinkSwitchElement"
-            thumbTintColor="#606060"
-            tintColor="#D3D3D3"
+            thumbTintColor="#7CC3C4"
+            tintColor="#D086AA"
             value={false}
           />
         </View>

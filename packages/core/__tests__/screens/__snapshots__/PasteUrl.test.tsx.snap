@@ -12,7 +12,7 @@ exports[`PasteUrl Screen Paste URL renders correctly 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "flex": 1,
     }
   }
@@ -49,8 +49,8 @@ exports[`PasteUrl Screen Paste URL renders correctly 1`] = `
           onChangeText={[Function]}
           style={
             Object {
-              "backgroundColor": "#D3D3D3",
-              "borderColor": "#313132",
+              "backgroundColor": "#D086AA",
+              "borderColor": "#151919",
               "borderRadius": 5,
               "borderWidth": 1,
               "color": "#FFFFFF",
@@ -137,7 +137,7 @@ exports[`PasteUrl Screen Paste URL renders correctly 1`] = `
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "backgroundColor": "rgba(53, 130, 63, 0.35)",
+                "backgroundColor": "rgba(9, 99, 101, 0.35)",
                 "borderRadius": 4,
                 "opacity": 1,
                 "padding": 16,
@@ -226,7 +226,7 @@ exports[`PasteUrl Screen Paste URL renders correctly 1`] = `
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "borderColor": "#42803E",
+                "borderColor": "#096365",
                 "borderRadius": 4,
                 "borderWidth": 2,
                 "opacity": 1,
@@ -255,7 +255,7 @@ exports[`PasteUrl Screen Paste URL renders correctly 1`] = `
                     },
                     Array [
                       Object {
-                        "color": "#42803E",
+                        "color": "#096365",
                         "fontSize": 18,
                         "fontWeight": "bold",
                         "textAlign": "center",

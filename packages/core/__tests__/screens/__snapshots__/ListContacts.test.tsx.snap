@@ -95,7 +95,7 @@ exports[`ListContacts Screen Renders correctly 1`] = `
     stickyHeaderIndices={Array []}
     style={
       Object {
-        "backgroundColor": "#313132",
+        "backgroundColor": "#096365",
       }
     }
     viewabilityConfigCallbackPairs={Array []}
@@ -146,7 +146,7 @@ exports[`ListContacts Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexDirection": "row",
                 "padding": 16,
               }
@@ -241,7 +241,7 @@ exports[`ListContacts Screen Renders correctly 1`] = `
         <View
           style={
             Object {
-              "backgroundColor": "#000000",
+              "backgroundColor": "#00212D",
               "height": 1,
               "marginHorizontal": 16,
             }
@@ -293,7 +293,7 @@ exports[`ListContacts Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexDirection": "row",
                 "padding": 16,
               }
@@ -388,7 +388,7 @@ exports[`ListContacts Screen Renders correctly 1`] = `
         <View
           style={
             Object {
-              "backgroundColor": "#000000",
+              "backgroundColor": "#00212D",
               "height": 1,
               "marginHorizontal": 16,
             }
@@ -440,7 +440,7 @@ exports[`ListContacts Screen Renders correctly 1`] = `
           <View
             style={
               Object {
-                "backgroundColor": "#313132",
+                "backgroundColor": "#096365",
                 "flexDirection": "row",
                 "padding": 16,
               }

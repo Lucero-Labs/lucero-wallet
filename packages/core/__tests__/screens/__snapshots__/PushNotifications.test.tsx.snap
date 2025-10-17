@@ -293,7 +293,7 @@ exports[`PushNotifications Screen Push notification screen renders correctly in 
             onStartShouldSetResponder={[Function]}
             style={
               Object {
-                "backgroundColor": "#42803E",
+                "backgroundColor": "#096365",
                 "borderRadius": 4,
                 "opacity": 1,
                 "padding": 16,

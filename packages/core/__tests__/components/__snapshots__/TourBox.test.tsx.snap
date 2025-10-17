@@ -6,8 +6,8 @@ exports[`TourBox Component Renders properly with defaults 1`] = `
   onTouchStart={[Function]}
   style={
     Object {
-      "backgroundColor": "#313132",
-      "borderColor": "#0099FF",
+      "backgroundColor": "#00212D",
+      "borderColor": "#0086AA",
       "borderRadius": 5,
       "borderWidth": 1,
       "flex": 1,
@@ -106,7 +106,7 @@ exports[`TourBox Component Renders properly with defaults 1`] = `
           style={
             Array [
               Object {
-                "color": "#0099FF",
+                "color": "#0086AA",
                 "fontSize": 30,
               },
               undefined,
@@ -190,7 +190,7 @@ exports[`TourBox Component Renders properly with defaults 1`] = `
           allowFontScaling={false}
           style={
             Object {
-              "color": "#42803E",
+              "color": "#096365",
               "fontSize": 18,
               "fontWeight": "bold",
             }
@@ -258,7 +258,7 @@ exports[`TourBox Component Renders properly with defaults 1`] = `
           allowFontScaling={false}
           style={
             Object {
-              "color": "#42803E",
+              "color": "#096365",
               "fontSize": 18,
               "fontWeight": "bold",
             }

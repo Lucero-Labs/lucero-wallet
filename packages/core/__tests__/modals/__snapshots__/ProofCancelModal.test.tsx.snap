@@ -17,7 +17,7 @@ exports[`ProofCancelModal Component Rerenders correctly when not visible 1`] = `
     }
     style={
       Object {
-        "backgroundColor": "#000000",
+        "backgroundColor": "#00212D",
         "flex": 1,
       }
     }
@@ -133,7 +133,7 @@ exports[`ProofCancelModal Component Rerenders correctly when not visible 1`] = `
           onStartShouldSetResponder={[Function]}
           style={
             Object {
-              "backgroundColor": "#42803E",
+              "backgroundColor": "#096365",
               "borderRadius": 4,
               "opacity": 1,
               "padding": 16,

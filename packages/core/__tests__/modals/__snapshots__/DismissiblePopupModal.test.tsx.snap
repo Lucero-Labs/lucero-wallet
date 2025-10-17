@@ -44,7 +44,7 @@ exports[`DismissiblePopupModal Component Renders correctly with call to action 1
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 33, 45, 0.5)",
           "flex": 1,
           "justifyContent": "center",
           "minHeight": 1334,
@@ -74,8 +74,8 @@ exports[`DismissiblePopupModal Component Renders correctly with call to action 1
         onStartShouldSetResponder={[Function]}
         style={
           Object {
-            "backgroundColor": "#313132",
-            "borderColor": "#0099FF",
+            "backgroundColor": "#00212D",
+            "borderColor": "#0086AA",
             "borderRadius": 5,
             "borderWidth": 1,
             "flex": 1,
@@ -110,7 +110,7 @@ exports[`DismissiblePopupModal Component Renders correctly with call to action 1
               style={
                 Array [
                   Object {
-                    "color": "#0099FF",
+                    "color": "#0086AA",
                     "fontSize": 30,
                   },
                   undefined,
@@ -213,7 +213,7 @@ exports[`DismissiblePopupModal Component Renders correctly with call to action 1
                 style={
                   Array [
                     Object {
-                      "color": "#0099FF",
+                      "color": "#0086AA",
                       "fontSize": 30,
                     },
                     undefined,
@@ -323,7 +323,7 @@ exports[`DismissiblePopupModal Component Renders correctly with call to action 1
               onStartShouldSetResponder={[Function]}
               style={
                 Object {
-                  "backgroundColor": "#42803E",
+                  "backgroundColor": "#096365",
                   "borderRadius": 4,
                   "opacity": 1,
                   "padding": 16,
@@ -419,7 +419,7 @@ exports[`DismissiblePopupModal Component Renders correctly without call to actio
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 33, 45, 0.5)",
           "flex": 1,
           "justifyContent": "center",
           "minHeight": 1334,
@@ -449,8 +449,8 @@ exports[`DismissiblePopupModal Component Renders correctly without call to actio
         onStartShouldSetResponder={[Function]}
         style={
           Object {
-            "backgroundColor": "#313132",
-            "borderColor": "#0099FF",
+            "backgroundColor": "#00212D",
+            "borderColor": "#0086AA",
             "borderRadius": 5,
             "borderWidth": 1,
             "flex": 1,
@@ -485,7 +485,7 @@ exports[`DismissiblePopupModal Component Renders correctly without call to actio
               style={
                 Array [
                   Object {
-                    "color": "#0099FF",
+                    "color": "#0086AA",
                     "fontSize": 30,
                   },
                   undefined,
@@ -588,7 +588,7 @@ exports[`DismissiblePopupModal Component Renders correctly without call to actio
                 style={
                   Array [
                     Object {
-                      "color": "#0099FF",
+                      "color": "#0086AA",
                       "fontSize": 30,
                     },
                     undefined,

@@ -44,7 +44,7 @@ exports[`ImageModal component Renders correctly 1`] = `
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 33, 45, 0.5)",
           "flex": 1,
           "justifyContent": "center",
           "minHeight": 1334,
@@ -75,7 +75,7 @@ exports[`ImageModal component Renders correctly 1`] = `
         onStartShouldSetResponder={[Function]}
         style={
           Object {
-            "backgroundColor": "#000000",
+            "backgroundColor": "#00212D",
             "flexShrink": 1,
           }
         }
@@ -141,7 +141,7 @@ exports[`ImageModal component Renders correctly 1`] = `
               style={
                 Array [
                   Object {
-                    "color": "#42803E",
+                    "color": "#096365",
                     "fontSize": 30,
                   },
                   undefined,

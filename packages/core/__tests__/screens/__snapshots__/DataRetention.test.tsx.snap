@@ -12,7 +12,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
   }
   style={
     Object {
-      "backgroundColor": "#000000",
+      "backgroundColor": "#00212D",
       "width": "100%",
     }
   }
@@ -21,7 +21,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
     style={
       Array [
         Object {
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "paddingHorizontal": 25,
           "paddingVertical": 16,
         },
@@ -72,11 +72,11 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
       collapsable={false}
       disableBuiltInState={true}
       disableText={true}
-      fillColor="#313132"
+      fillColor="#096365"
       focusable={true}
       innerIconStyle={
         Object {
-          "borderColor": "#42803E",
+          "borderColor": "#096365",
           "borderWidth": 2,
         }
       }
@@ -101,14 +101,14 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
         ]
       }
       testID="com.ariesbifold:id/dataRetentionOn"
-      unfillColor="#313132"
+      unfillColor="#096365"
     >
       <View
         collapsable={false}
         style={
           Object {
             "alignItems": "center",
-            "backgroundColor": "#313132",
+            "backgroundColor": "#096365",
             "borderRadius": 18,
             "height": 36,
             "justifyContent": "center",
@@ -126,7 +126,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
             Array [
               Object {
                 "alignItems": "center",
-                "borderColor": "#313132",
+                "borderColor": "#096365",
                 "borderRadius": 18,
                 "borderWidth": 1,
                 "height": 36,
@@ -134,7 +134,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
                 "width": 36,
               },
               Object {
-                "borderColor": "#42803E",
+                "borderColor": "#096365",
                 "borderWidth": 2,
               },
             ]
@@ -146,7 +146,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
             style={
               Array [
                 Object {
-                  "color": "#42803E",
+                  "color": "#096365",
                   "fontSize": 18,
                 },
                 undefined,
@@ -168,14 +168,14 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
   <View
     style={
       Object {
-        "backgroundColor": "#313132",
+        "backgroundColor": "#096365",
       }
     }
   >
     <View
       style={
         Object {
-          "borderBottomColor": "#000000",
+          "borderBottomColor": "#00212D",
           "borderBottomWidth": 1,
           "marginHorizontal": 25,
         }
@@ -186,7 +186,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
     style={
       Array [
         Object {
-          "backgroundColor": "#313132",
+          "backgroundColor": "#096365",
           "paddingHorizontal": 25,
           "paddingVertical": 16,
         },
@@ -237,11 +237,11 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
       collapsable={false}
       disableBuiltInState={true}
       disableText={true}
-      fillColor="#313132"
+      fillColor="#096365"
       focusable={true}
       innerIconStyle={
         Object {
-          "borderColor": "#42803E",
+          "borderColor": "#096365",
           "borderWidth": 2,
         }
       }
@@ -266,14 +266,14 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
         ]
       }
       testID="com.ariesbifold:id/dataRetentionOff"
-      unfillColor="#313132"
+      unfillColor="#096365"
     >
       <View
         collapsable={false}
         style={
           Object {
             "alignItems": "center",
-            "backgroundColor": "#313132",
+            "backgroundColor": "#096365",
             "borderRadius": 18,
             "height": 36,
             "justifyContent": "center",
@@ -291,7 +291,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
             Array [
               Object {
                 "alignItems": "center",
-                "borderColor": "#313132",
+                "borderColor": "#096365",
                 "borderRadius": 18,
                 "borderWidth": 1,
                 "height": 36,
@@ -299,7 +299,7 @@ exports[`DataRetention Screen screen renders correctly 1`] = `
                 "width": 36,
               },
               Object {
-                "borderColor": "#42803E",
+                "borderColor": "#096365",
                 "borderWidth": 2,
               },
             ]

@@ -24,14 +24,14 @@ exports[`CameraDisclosureModal Component Renders correctly 1`] = `
     }
     style={
       Object {
-        "backgroundColor": "#000000",
+        "backgroundColor": "#00212D",
       }
     }
   >
     <RCTScrollView
       style={
         Object {
-          "backgroundColor": "#000000",
+          "backgroundColor": "#00212D",
           "height": "100%",
           "padding": 20,
         }
@@ -99,7 +99,7 @@ exports[`CameraDisclosureModal Component Renders correctly 1`] = `
     <View
       style={
         Object {
-          "backgroundColor": "#000000",
+          "backgroundColor": "#00212D",
           "margin": 20,
           "marginTop": "auto",
         }
@@ -144,7 +144,7 @@ exports[`CameraDisclosureModal Component Renders correctly 1`] = `
           onStartShouldSetResponder={[Function]}
           style={
             Object {
-              "backgroundColor": "#42803E",
+              "backgroundColor": "#096365",
               "borderRadius": 4,
               "opacity": 1,
               "padding": 16,
@@ -228,7 +228,7 @@ exports[`CameraDisclosureModal Component Renders correctly 1`] = `
           onStartShouldSetResponder={[Function]}
           style={
             Object {
-              "borderColor": "#42803E",
+              "borderColor": "#096365",
               "borderRadius": 4,
               "borderWidth": 2,
               "opacity": 1,
@@ -257,7 +257,7 @@ exports[`CameraDisclosureModal Component Renders correctly 1`] = `
                   },
                   Array [
                     Object {
-                      "color": "#42803E",
+                      "color": "#096365",
                       "fontSize": 18,
                       "fontWeight": "bold",
                       "textAlign": "center",

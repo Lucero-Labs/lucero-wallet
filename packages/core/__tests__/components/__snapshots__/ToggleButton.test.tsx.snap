@@ -39,7 +39,7 @@ exports[`ToggleButton Component renders correctly when disabled 1`] = `
     collapsable={false}
     style={
       Object {
-        "backgroundColor": "rgba(211, 211, 211, 1)",
+        "backgroundColor": "rgba(208, 134, 170, 1)",
         "borderRadius": 25,
         "height": 30,
         "justifyContent": "center",
@@ -73,7 +73,7 @@ exports[`ToggleButton Component renders correctly when disabled 1`] = `
         style={
           Array [
             Object {
-              "color": "#606060",
+              "color": "#7CC3C4",
               "fontSize": 15,
             },
             undefined,
@@ -132,7 +132,7 @@ exports[`ToggleButton Component renders correctly when enabled 1`] = `
     collapsable={false}
     style={
       Object {
-        "backgroundColor": "rgba(66, 128, 62, 1)",
+        "backgroundColor": "rgba(9, 99, 101, 1)",
         "borderRadius": 25,
         "height": 30,
         "justifyContent": "center",
@@ -166,7 +166,7 @@ exports[`ToggleButton Component renders correctly when enabled 1`] = `
         style={
           Array [
             Object {
-              "color": "#42803E",
+              "color": "#096365",
               "fontSize": 15,
             },
             undefined,
@@ -225,7 +225,7 @@ exports[`ToggleButton Component renders correctly when not available 1`] = `
     collapsable={false}
     style={
       Object {
-        "backgroundColor": "rgba(211, 211, 211, 1)",
+        "backgroundColor": "rgba(208, 134, 170, 1)",
         "borderRadius": 25,
         "height": 30,
         "justifyContent": "center",
@@ -259,7 +259,7 @@ exports[`ToggleButton Component renders correctly when not available 1`] = `
         style={
           Array [
             Object {
-              "color": "#606060",
+              "color": "#7CC3C4",
               "fontSize": 15,
             },
             undefined,
