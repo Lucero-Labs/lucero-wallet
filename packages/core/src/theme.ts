@@ -237,7 +237,7 @@ const GrayscaleColors: IGrayscaleColors = {
   black: '#00212D',
   darkGrey: '#151919',
   mediumGrey: '#7CC3C4',
-  lightGrey: '#D086AA',
+  lightGrey: '#bcbabbff',
   veryLightGrey: '#F4DD7B',
   white: '#FFFFFF',
 }

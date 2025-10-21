@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-  package="com.ariesbifold">
+  package="com.lucerolabs.wallet">
 
     <uses-permission android:name="android.permission.USE_BIOMETRIC" />
     <uses-permission android:name="android.permission.USE_FINGERPRINT" />
@@ -11,7 +11,7 @@
     <application
       android:name=".MainApplication"
       android:label="@string/app_name"
-      android:icon="@mipmap/basic_swish"
+      android:icon="@mipmap/lucero_icon"
       android:allowBackup="false"
       android:resizeableActivity="false"
       android:theme="@style/AppTheme"

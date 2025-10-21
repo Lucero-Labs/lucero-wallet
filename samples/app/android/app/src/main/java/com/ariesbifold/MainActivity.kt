@@ -1,4 +1,4 @@
-package com.ariesbifold
+package com.lucerolabs.wallet
 import expo.modules.ReactActivityDelegateWrapper
 
 import com.facebook.react.ReactActivity
